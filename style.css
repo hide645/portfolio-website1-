@@ -1,0 +1,156 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-color: #353e45;
+    --container-size: 1400px;
+}
+
+.container {
+    max-width: var(--container-size);
+    margin-left: auto;
+    margin-right: auto;
+    height: 100%;
+}
+
+header {
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: clamp(20px, 4.5vw, 45px) clamp(20px, 3vw, 30px);
+    }
+
+    .site-logo {
+        img {
+            width: clamp(130px, 9.7vw, 150px);
+            border-radius: 5px;
+        }
+
+    }
+
+    nav {
+        ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+
+            a {
+                text-decoration: none;
+                color: var(--font-color);
+            }
+        }
+    }
+}
+
+.fv {
+    img {
+        width: 100%;
+        vertical-align: bottom;
+    }
+}
+
+.about {
+    .container {
+        padding: clamp(20px, 4.5vw, 45px);
+    }
+
+    h2 {
+        text-align: center;
+        color: var(--font-color);
+        font-size: clamp(30px, 2.8vw, 50px);
+        padding: 40px;
+        text-decoration: underline var(--font-color) solid 2px;
+        text-underline-offset: 10px;
+    }
+
+    .items {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        max-width: 600px;
+        margin: 0 auto;
+
+
+
+        .item {
+
+            img {
+                width: 100%;
+                max-width: clamp(200px, 20.8vw, 400px);
+                border-radius: 50%;
+            }
+        }
+
+    }
+
+    @media (max-width: 758px) {
+        .items {
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+
+            .item {
+                width: 100%;
+
+                img {
+                    max-width: 150px;
+                }
+            }
+
+        }
+
+    }
+}
+
+.menu {
+    .container {
+        padding: clamp(20px, 4.5vw, 45px);
+    }
+
+    h2 {
+        text-align: center;
+        color: var(--font-color);
+        font-size: clamp(30px, 2.8vw, 50px);
+        padding: 40px;
+        text-decoration: underline var(--font-color) solid 2px;
+        text-underline-offset: 10px;
+        text-align: center;
+
+    }
+
+    .items {
+        display: flex;
+        gap: 30px;
+
+        .item {
+
+            img {
+                width: 100%;
+            }
+        }
+    }
+
+    @media (max-width: 758px) {
+        .items {
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+
+            .item {
+                width: 100%;
+            }
+
+        }
+    }
+
+}
+footer {
+    text-align: center;
+    font-size: 18px;
+    color: var(--font-color);
+    font-weight: 600;
+}
